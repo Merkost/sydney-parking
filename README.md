@@ -1,5 +1,7 @@
 # Sydney street parking map, with an MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-merkost-sydney-parking-3845b2e1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-merkost-sydney-parking-3845b2e1)
+
 **[Parkawhile](https://parkawhile.app/)** is a free map of street parking in Sydney, Australia. It shows how long you can stay, what the meter costs and which streets are free, for the day and the hour you arrive. No account, no key.
 
 - **For drivers:** [open the map](https://parkawhile.app/map)
