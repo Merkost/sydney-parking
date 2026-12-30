@@ -2,7 +2,8 @@
 
 **[Parkawhile](https://parkawhile.app/)** is a free map of street parking in Sydney, Australia. It shows how long you can stay, what the meter costs and which streets are free, for the day and the hour you arrive. No account, no key.
 
-- **For drivers:** [open the map](https://parkawhile.app/map)
+- **For drivers:** [open the map](https://parkawhile.app/map), or get the free app for iPhone [on the App Store](https://apps.apple.com/app/id6852917853)
+- **For a website:** [a link or a button](https://parkawhile.app/parking/clinics-and-venues/) that opens the map around your address
 - **For ChatGPT, Claude and other assistants:** `https://parkawhile.app/mcp`
 
 <p>
